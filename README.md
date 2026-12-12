@@ -17,6 +17,7 @@ Still in high school (and proud of it)
 
 ### Programming languages:
 - Python (mainly)
+- C++
 - C#
 - Gathering resources to learn more languages: 
     **Typescript**,
